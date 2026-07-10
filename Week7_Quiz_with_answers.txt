@@ -1,0 +1,475 @@
+Business Data Analysis Quiz
+
+Section 1: Principles of Effective Data Visualization (10 Qs)
+
+Q1: What is the main goal of effective data visualization?
+A) Make charts colorful
+B) Communicate insights clearly and accurately  <-- marked answer
+C) Show all raw data
+D) Replace reports entirely
+
+Q2: Which of the following is a key principle of effective data
+visualization?
+A) Clarity  <-- marked answer
+B) Complexity
+C) Random colors
+D) Ignoring scale
+
+Q3: What type of chart is best for showing trends over time?
+A) Bar chart
+B) Pie chart
+C) Line chart  <-- marked answer
+D) Scatter plot
+
+Q4: Which principle ensures that the viewer understands the scale and
+units of the visualization?
+A) Accuracy
+B) Storytelling
+C) Interactivity  <-- marked answer
+D) Color usage
+
+Q5: Overloading a chart with too much information violates which
+principle?
+A) Relevance
+B) Simplicity  <-- marked answer
+C) Aesthetics
+D) Data integration
+
+Q6: What is an example of an effective visual cue?
+A) Using the same color for all bars
+B) Highlighting important data points  <-- marked answer
+C) Using 3D charts unnecessarily
+D) Removing axis labels
+
+Q7: Which is NOT a principle of effective data visualization?
+A) Clarity
+B) Simplicity
+C) Complexity  <-- marked answer
+D) Accuracy
+
+Q8: Why should visualizations avoid distortion?
+A) To save space
+B) To maintain truthful representation of data  <-- marked answer
+C) To impress the audience
+D) To add colors
+
+Q9: What is a common mistake in data visualization?
+A) Using consistent scale  <-- marked answer
+B) Using pie charts for parts-to-whole
+C) Labeling axes
+D) Using color to highlight key points
+
+Q10: What does the principle of relevance emphasize?
+A) Using all available data
+B) Showing only the data that supports the decision  <-- marked answer
+C) Using bright colors
+D) Adding 3D effects
+
+Section 2: Visual Storytelling & Tools (10 Qs)
+
+Q11: Visual storytelling helps to:
+A) Display raw data only
+B) Communicate a message clearly  <-- marked answer
+C) Replace written reports
+D) Avoid using charts
+
+Q12: Which of the following is a storytelling technique in data
+visualization?
+A) Narrative flow  <-- marked answer
+B) Random color selection
+C) 3D charts
+D) Ignoring audience
+
+Q13: Which tool is commonly used for interactive dashboards?
+A) Word
+B) Excel
+C) Tableau  <-- marked answer
+D) PowerPoint
+
+Q14: Power BI is primarily used for:
+A) Word processing
+B) Creating interactive data visualizations  <-- marked answer
+C) Coding applications
+D) Graphic design
+
+Q15: What does interactive visualization allow the user to do?
+A) Edit the data permanently
+B) Explore data dynamically  <-- marked answer
+C) Print charts only
+D) Change axis labels randomly
+
+Q16: Which KPI tracking approach is most effective?
+A) Static reports
+B) Real-time dashboards  <-- marked answer
+C) Handwritten notes
+D) PowerPoint slides without data
+
+Q17: What is the advantage of linking insights to business decisions?
+A) To make reports look nice
+B) To ensure insights drive action  <-- marked answer
+C) To increase presentation length
+D) To use more charts
+
+Q18: Which is a common KPI visualization tool?
+A) Tableau  <-- marked answer
+B) Photoshop
+C) Illustrator
+D) Notepad
+
+Q19: Real-time dashboards are important because:
+A) They look attractive
+B) They provide timely insights for decision-making  <-- marked answer
+C) They replace meetings
+D) They remove the need for analysis
+
+Q20: Visualizations as decision tools help to:
+A) Confuse stakeholders
+B) Simplify complex data for informed decisions  <-- marked answer
+C) Only display past data
+D) Replace all analytics
+
+Section 3: Presenting Analytics Findings (5 Qs)
+
+Q21: When presenting analytics findings to stakeholders, the focus
+should be on:
+A) Accuracy and relevance  <-- marked answer
+B) Adding as many charts as possible
+C) Using technical jargon
+D) Showing raw data only
+
+Q22: Tailoring content for executives means:
+A) Using detailed technical explanations
+B) Highlighting key insights and decisions  <-- marked answer
+C) Showing all raw datasets
+D) Using complex math formulas
+
+Q23: Which of the following is a key element of a stakeholder
+presentation?
+A) Clear narrative  <-- marked answer
+B) Random slides
+C) Excessive tables
+D) Only raw numbers
+
+Q24: What is the benefit of visual storytelling in presentations?
+A) Makes slides colorful
+B) Makes complex data understandable  <-- marked answer
+C) Reduces the number of slides
+D) Avoids using charts
+
+Q25: A good stakeholder presentation should:
+A) Focus only on analytics methods
+B) Translate findings into actionable recommendations  <-- marked answer
+C) Avoid conclusions
+D) Be text-heavy
+
+Section 4: Importance of AI/ML in Industry & Risk Management (10 Qs)
+
+Q26: AI/ML is important in industry because it:
+A) Replaces all human workers
+[B) Automates processes, improves decisions, and predicts
+outcomes]{.mark}
+C) Only works in IT companies
+D) Is expensive and complicated
+
+Q27: Risk management in AI/ML ensures:
+A) Faster computation
+B) Safe, fair, and reliable model deployment  <-- marked answer
+C) Unlimited data usage
+D) Model complexity
+
+Q28: Which is a key risk in AI/ML?
+A) Bias  <-- marked answer
+B) Color usage
+C) Font style
+D) Slide design
+
+Q29: Another key AI/ML risk is:
+A) Overfitting  <-- marked answer
+B) Typing errors
+C) Chart selection
+D) PowerPoint layout
+
+Q30: Underfitting occurs when:
+A) Model memorizes training data
+B) Model is too simple and inaccurate  <-- marked answer
+C) Model is fully transparent
+D) Data is clean
+
+Q31: Transparency in AI means:
+A) Model predictions are understandable  <-- marked answer
+B) Model uses fancy algorithms
+C) Model runs faster
+D) Model stores all raw data
+
+Q32: Ethical risks in AI include:
+A) Biased outcomes  <-- marked answer
+B) Faster computation
+C) Graph colors
+D) Dashboard layouts
+
+Q33: Operational risks in AI include:
+A) Model failing in real-world usage  <-- marked answer
+B) Using interactive dashboards
+C) KPI mislabeling
+D) Storytelling errors
+
+Q34: Which tool improves AI transparency?
+A) SHAP  <-- marked answer
+B) Photoshop
+C) Illustrator
+D) Excel
+
+Q35: LIME is used to:
+A) Increase dataset size
+B) Explain predictions of complex models  <-- marked answer
+C) Visualize KPIs
+D) Edit PowerPoint slides
+
+Section 5: Key Risks in AI/ML (10 Qs)
+
+Q36: Which of the following is an example of bias in AI?
+A) Model predicts equally for all groups
+B) Model favors one group over another  <-- marked answer
+C) Model has high accuracy
+D) Model runs faster
+
+Q37: Overfitting typically results in:
+A) Poor performance on new data  <-- marked answer
+B) High generalization
+C) Reduced training accuracy
+D) Transparent predictions
+
+Q38: Underfitting occurs when a model:
+A) Captures all patterns perfectly
+B) Is too simple to learn patterns  <-- marked answer
+C) Overuses features
+D) Has high training accuracy but low test accuracy
+
+Q39: Transparency problems in AI often lead to:
+A) Faster predictions
+B) Difficulty explaining decisions  <-- marked answer
+C) Less data storage
+D) Increased accuracy
+
+Q40: Ethical AI requires:
+A) Ignoring bias
+B) Treating all users fairly  <-- marked answer
+C) Faster computation
+D) Using only complex models
+
+Q41: Operational risk in AI means:
+A) Model fails or misbehaves in real-world conditions  <-- marked answer
+B) Model runs slower
+C) Stakeholders don't like charts
+D) Model uses cloud computing
+
+Q42: A biased hiring AI would be an example of:
+A) Operational risk
+B) Ethical risk  <-- marked answer
+C) Performance risk
+D) Transparency risk
+
+Q43: Using SHAP or LIME helps manage which risk?
+A) Overfitting
+B) Transparency  <-- marked answer
+C) Data imbalance
+D) Operational error
+
+Q44: Which of the following can reduce bias?
+A) Collect balanced training data  <-- marked answer
+B) Increase hidden layers
+C) Avoid testing
+D) Remove interpretability tools
+
+Q45: Fairness metrics are used to:
+A) Measure speed
+B) Evaluate equal treatment across groups  <-- marked answer
+C) Test dashboards
+D) Improve visualization colors
+
+Section 6: Evaluating Models for Risks (10 Qs)
+
+Q46: Performance metrics measure:
+A) How well a model performs  <-- marked answer
+B) How ethical the model is
+C) The number of charts
+D) Stakeholder engagement
+
+Q47: Accuracy, precision, and recall are examples of:
+A) Fairness metrics
+B) Performance metrics  <-- marked answer
+C) Validation methods
+D) Dashboard KPIs
+
+Q48: Validation methods are used to:
+A) Check model performance on new/unseen data  <-- marked answer
+B) Add color to dashboards
+C) Record KPIs
+D) Improve storytelling
+
+Q49: Cross-validation is a technique to:
+A) Test model reliability  <-- marked answer
+B) Improve visualization colors
+C) Increase dataset size
+D) Measure stakeholder satisfaction
+
+Q50: Fairness metrics ensure that:
+A) All data is stored
+B[) Model predictions treat groups equally]{.mark}
+C) Charts are visually appealing
+D) Dashboards update automatically
+
+Q51: What does overfitting usually affect?
+A) Model generalization  <-- marked answer
+B) Stakeholder reports
+C) Dashboard interactivity
+D) KPI labels
+
+Q52: Underfitting affects:
+A) Model accuracy  <-- marked answer
+B) Number of slides
+C) Power BI connections
+D) Visualization colors
+
+Q53: Which validation method splits data into training and testing
+sets?
+A) Random sampling  <-- marked answer
+B) LIME
+C) SHAP
+D) Tableau
+
+Q54: Why is it important to evaluate models for risk?
+A) To ensure the model is safe, fair, and reliable  <-- marked answer
+B) To make slides colorful
+C) To add interactive charts
+D) To increase computation speed
+
+Q55: Fairness evaluation is especially important for:
+A) Marketing dashboards
+B) Models affecting humans or critical decisions  <-- marked answer
+C) Database storage
+D) Line charts
+
+Section 7: KPI Tracking and Dashboards (10 Qs)
+
+Q56: KPI stands for:
+A) Key Performance Indicator  <-- marked answer
+B) Knowledge Processing Index
+C) Key Predictive Insight
+D) Known Probability Indicator
+
+Q57: Real-time dashboards are useful because they:
+A) Look visually attractive
+B) Provide immediate insights for decision-making  <-- marked answer
+C) Replace presentations
+D) Reduce data accuracy
+
+Q58: Which tool can create interactive dashboards?
+A) PowerPoint
+B) Tableau  <-- marked answer
+C) Word
+D) Photoshop
+
+Q59: Linking insights with business decisions ensures:
+A) Reports are longer
+B) Decisions are supported by evidence  <-- marked answer
+C) Dashboards look colorful
+D) Stakeholders are entertained
+
+Q60: A good KPI dashboard should:
+A) Update regularly and show actionable metrics  <-- marked answer
+B) Display all raw data
+C) Only show historical trends
+D) Avoid charts
+
+Q61: Which is an example of a KPI?
+A) Customer churn rate  <-- marked answer
+B) Number of slides
+C) Chart color scheme
+D) Dashboard layout
+
+Q62: Interactive visualization helps:
+A) Explore data dynamically  <-- marked answer
+B) Edit original dataset permanently
+C) Add unrelated metrics
+D) Change colors randomly
+
+Q63: Linking dashboards to decisions helps:
+A) Track model performance in isolation
+B) Ensure insights lead to business action  <-- marked answer
+C) Replace AI models
+D) Simplify visual colors
+
+Q64: Which is NOT a KPI tracking tool?
+A) Power BI
+B) Tableau
+C) Photoshop  <-- marked answer
+D) Excel
+
+Q65: Real-time KPI dashboards improve:
+A) Decision speed and accuracy  <-- marked answer
+B) Number of slides
+C) Font usage
+D) Colorfulness
+
+Section 8: Drafting Stakeholder Presentation (10 Qs)
+
+Q66: The main goal of a stakeholder presentation is to:
+A) Show raw data
+B) Communicate findings clearly and support decisions  <-- marked answer
+C) Impress with complex charts
+D) Avoid conclusions
+
+Q67: A good stakeholder presentation should include:
+A) Insights, recommendations, and key findings  <-- marked answer
+B) Only methodology
+C) Only charts
+D) Only tables
+
+Q68: Visual storytelling in presentations helps:
+A) Simplify complex data  <-- marked answer
+B) Replace analysis
+C) Add more charts
+D) Avoid recommendations
+
+Q69: Tailoring content for managers means:
+A) Highlighting key actionable insights  <-- marked answer
+B) Showing all raw numbers
+C) Focusing on technical details
+D) Avoiding conclusions
+
+Q70: Drafting a stakeholder presentation should prioritize:
+A) Narrative clarity and simplicity  <-- marked answer
+B) Including all dataset features
+C) Using maximum slides
+D) Only colors
+
+Q71: Which is a key benefit of visual storytelling in presentations?
+A) Reduces slide numbers
+B) Helps stakeholders understand insights  <-- marked answer
+C) Replaces analysis
+D) Makes dashboards interactive
+
+Q72: Recommendations in stakeholder presentations should be:
+A) Based on data insights  <-- marked answer
+B) Generic and vague
+C) Optional
+D) Avoided
+
+Q73: When presenting findings, it's important to:
+A) Focus only on charts
+B) Focus on actionable business implications  <-- marked answer
+C) Show all raw data
+D) Avoid KPIs
+
+Q74: Which tool is commonly used for stakeholder presentations?
+A) Tableau
+B) Power BI  <-- marked answer
+C) PowerPoint
+D) Excel
+
+Q75: The final stakeholder presentation should:
+A) Confuse stakeholders
+B) Translate analytics into decisions  <-- marked answer
+C) Ignore ethical considerations
+D) Only show dashboards
